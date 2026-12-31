@@ -4,6 +4,6 @@
   "private": true,
   "description": "Aplicativo estático de gestão de sinistros Parceiro Spot",
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test *.test.js"
   }
 }

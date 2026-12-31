@@ -1,6 +1,6 @@
 # Registro de Sinistros — Parceiro Spot
 
-Aplicativo estático em português para cadastrar sinistros, importar fichas em texto, organizar documentos e analisar valores por mês. Os arquivos principais (`index.html`, `style.css`, `app.js`, `ficha-parser.js`, `document-types.js` e `finance-summary.js`) ficam juntos na raiz do projeto; os assets ficam em `assets/`.
+Aplicativo estático em português para cadastrar sinistros, importar fichas em texto, organizar documentos e analisar valores por mês. Os arquivos principais (`index.html`, `style.css`, `app.js`, `ficha-parser.js`, `document-types.js` e `finance-summary.js`) e as imagens ficam juntos na raiz do projeto, sem pastas.
 
 ## Executar localmente
 
@@ -15,6 +15,10 @@ Abra `http://localhost:8000`. Para os testes automatizados, execute `npm test` (
 ## Reconhecimento de arquivos
 
 Selecione ou solte a ficha `.txt` na captação: o sistema identifica o texto, preenche o formulário e abre os campos para conferência. PDF, imagens e arquivos `.xls`, `.xlsx`, `.xlsm` e `.csv` podem ser anexados. Planilhas ficam classificadas como **Demonstrativo de prejuízo** e são guardadas como arquivo original; seus valores e células não são importados automaticamente para os campos do sinistro.
+
+## Preencher manualmente
+
+No topo da captação rápida, digite o nome do motorista. O sistema abre a aba **Formulário** para você preencher.
 
 ## Dashboard e valores
 
