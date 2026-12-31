@@ -1,0 +1,9 @@
+{
+  "name": "registro-de-sinistros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicativo estático de gestão de sinistros Parceiro Spot",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

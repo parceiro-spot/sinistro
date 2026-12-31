@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parceiro Spot · Gestão de Sinistros</title><link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button class="brand" data-go="inicio" aria-label="Voltar ao início">
+    <img src="assets/logo.png" alt="">
+    <span><strong>Parceiro<span>Spot</span></strong><small>Gestão de Sinistros</small></span>
+  </button>
+  <div class="menu-wrap">
+    <button id="menuToggle" class="menu-square" aria-expanded="false" aria-controls="menuPanel" aria-label="Abrir menu"><i></i><i></i><i></i><span>Menu</span></button>
+    <div id="menuPanel" class="menu-panel" hidden>
+      <button data-go="analise">Análise</button>
+      <button data-go="lista">Registros</button>
+      <div class="menu-divider"></div>
+      <button id="exp">Baixar backup</button>
+      <label class="menu-action">Restaurar backup<input id="imp" type="file" accept=".json" hidden></label>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<script src="ficha-parser.js"></script>
+<script src="document-types.js"></script>
+<script src="finance-summary.js"></script>
+<script src="app.js"></script>
+</body></html>
